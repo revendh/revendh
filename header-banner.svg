@@ -1,0 +1,12 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bgGradient)"/>
+  <text x="600" y="128" font-family="Segoe UI, Verdana, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF" text-anchor="middle">Revendh Kumar M</text>
+  <text x="600" y="172" font-family="Segoe UI, Verdana, Arial, sans-serif" font-size="20" fill="#9FD3FF" text-anchor="middle">DevSecOps Engineer - Kubernetes and GitOps Specialist</text>
+</svg>
