@@ -281,7 +281,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=revendh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=revendh&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=revendh&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revendh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
