@@ -15,11 +15,11 @@
 
 <br><br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revendh-kumar)
 [![Gmail](https://img.shields.io/badge/Email-revendh2704%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:revendh2704@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-github-handle)
-[![Profile Views](https://komarev.com/ghpvc/?username=your-github-handle&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/your-github-handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://revendhkumar.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revendh)
+[![Profile Views](https://komarev.com/ghpvc/?username=revendh&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/revendh)
 
 </div>
 
@@ -280,18 +280,18 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=your-github-handle&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=your-github-handle&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=revendh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=revendh&theme=tokyonight&hide_border=true&background=0D1117"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-handle&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revendh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github-handle&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=revendh&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=your-github-handle&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=revendh&theme=tokyonight&no-frame=true&row=1&column=7"/>
 
 </div>
 
-> 💡 Swap `your-github-handle` for your real GitHub username to bring every widget above to life.
+> 💡 Swap `revendh` for your real GitHub username to bring every widget above to life.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
 
@@ -309,10 +309,10 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 ## 🤝 Let's Build Something Secure Together
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revendh-kumar)
 [![Gmail](https://img.shields.io/badge/Email-revendh2704%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:revendh2704@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-github-handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://revendhkumar.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revendh)
 
 <br>
 
@@ -323,4 +323,3 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
 
 </div>
-
