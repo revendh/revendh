@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=260&section=header&text=Revendh%20Kumar%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevSecOps%20Engineer%20-%20Kubernetes%20%26%20GitOps%20Specialist&descAlignY=58&descSize=20" width="100%"/>
+<img src="header-banner.svg" width="100%"/>
 
 <br>
 
@@ -23,7 +23,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🧭 Executive Summary
 
@@ -63,7 +63,7 @@
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🚀 About Me
 
@@ -81,7 +81,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 - 🌐 **Hybrid-Cloud Practitioner** — zero-downtime migrations across on-prem and cloud, validated in production
 - 📖 **Perpetual Learner** — currently deep in platform engineering, supply-chain security, and AI-assisted DevSecOps
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 💼 Impact Highlights
 
@@ -96,7 +96,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 <tr><td>Kubernetes hardening for NCCS compliance alignment</td><td>Platform met <b>regulatory security baselines</b></td></tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🛠 Tech Arsenal
 
@@ -154,7 +154,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🔥 Core Competency Matrix
 
@@ -172,7 +172,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 <tr><td>Rust for Systems Programming</td><td><img src="https://progress-bar.xyz/78?title=Proficient&color=orange"/></td></tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 📈 Professional Journey
 
@@ -197,7 +197,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🚀 Flagship Projects
 
@@ -248,7 +248,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 📚 Certifications
 
@@ -260,7 +260,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🎯 Currently Leveling Up
 
@@ -274,7 +274,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 📊 GitHub Analytics
 
@@ -293,7 +293,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 > 💡 Swap `revendh` for your real GitHub username to bring every widget above to life.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 ## 🌱 Areas of Interest
 
@@ -303,7 +303,7 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=2&section=header" width="100%"/>
+---
 
 <div align="center">
 
@@ -320,6 +320,6 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer" width="100%"/>
+<img src="footer-banner.svg" width="100%"/>
 
 </div>
