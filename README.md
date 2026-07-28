@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Revendh%20Kumar%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Kubernetes%20%26%20GitOps%20Specialist&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=260&section=header&text=Revendh%20Kumar%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevSecOps%20Engineer%20-%20Kubernetes%20%26%20GitOps%20Specialist&descAlignY=58&descSize=20" width="100%"/>
 
 <br>
 
@@ -320,6 +320,6 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer" width="100%"/>
 
 </div>
