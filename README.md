@@ -106,6 +106,38 @@ fun_fact: I write Rust for infrastructure that can't afford to restart
 
 ## 🚀 Projects
 
+### 🏆 Appian Modernization: Enterprise CI/CD and AI Agent Delivery on AWS &nbsp; `CURRENT`
+
+**Role:** DevOps Engineer · **Client:** a global media and entertainment company
+
+**The challenge:** modernize a large enterprise platform with fast, repeatable and secure releases, and ship AI agents to production the same way as any other service.
+
+**What I own:** the full CI/CD lifecycle, covering design, implementation and ongoing management.
+
+- 🤖 **AI agent delivery:** automated deployment of Amazon Bedrock agents through a GitOps pipeline, so every change is versioned, reviewed and repeatable
+- 🏗️ **Pipeline engineering:** build, test and release automation from commit to deployment, with AWS CodeBuild and container images in Amazon ECR
+- ☁️ **AWS infrastructure:** provisioning and managing Bedrock, IAM, S3, ECR, CodeBuild, SSM, Secrets Manager, Lambda, CloudFront and CloudWatch
+- 🔐 **Secure by design:** least-privilege IAM roles, and secrets and configuration kept in Secrets Manager and SSM instead of code
+- 📈 **Observability:** logs and metrics in CloudWatch to track pipeline and runtime health
+
+```mermaid
+flowchart LR
+    A[Developer commit] --> B[GitHub]
+    B --> C[AWS CodeBuild<br/>build and test]
+    C --> D[Amazon ECR<br/>container images]
+    B --> E[GitOps pipeline]
+    E --> F[Amazon Bedrock agents]
+    E --> G[Lambda and CloudFront]
+    H[IAM, Secrets Manager, SSM] -.-> C
+    H -.-> E
+    I[CloudWatch] -.-> F
+    I -.-> G
+```
+
+**Stack:** `AWS` `Amazon Bedrock` `CodeBuild` `ECR` `Lambda` `CloudFront` `CloudWatch` `IAM` `Secrets Manager` `SSM` `S3` `GitOps` `CI/CD`
+
+*Client-specific details are confidential and not shown here.*
+
 ### 🛰️ TE-OSM: Network Function Orchestration Platform (ETSI-based)
 Security hardening and CI/CD-integrated application security testing for an ETSI-based orchestration platform, aligned with NCCS requirements.  
 **Stack:** `Kubernetes` `CI/CD` `SAST` `DAST` `SCA`
